@@ -37,7 +37,6 @@
 # -------------------------------------------------------------------------- #
 
 
-set_global_assignment -name FAMILY "Cyclone IV E"
 set_global_assignment -name DEVICE EP2AGX45DF29C6
 set_global_assignment -name FAMILY "Arria II GX"
 set_global_assignment -name TOP_LEVEL_ENTITY Adder_CSA
